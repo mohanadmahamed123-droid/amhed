@@ -1,0 +1,232 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى أخويا أحمد ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg,#10101c,#25203c,#171725);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 90px 20px;
+    background: linear-gradient(#0008,#0009),
+    url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1600')
+    center/cover;
+}
+
+header h1 {
+    font-size: 45px;
+    color: #ffb6c9;
+    text-shadow: 0 0 20px #ff4d79;
+}
+
+header p {
+    font-size: 21px;
+    margin-top: 15px;
+}
+
+section {
+    padding: 55px 20px;
+}
+
+h2 {
+    color: #ff9db8;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.message {
+    max-width: 750px;
+    margin: auto;
+    background: #ffffff12;
+    padding: 30px;
+    border-radius: 20px;
+    line-height: 2.2;
+    border: 1px solid #ff9db855;
+    font-size: 19px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 25px #ff739b;
+}
+
+.poem {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #ffffff12;
+    border-radius: 18px;
+    line-height: 2.3;
+    border-right: 4px solid #ff739b;
+}
+
+footer {
+    padding: 35px;
+    background: #0b0b14;
+    color: #ffb6c9;
+    font-size: 20px;
+}
+
+footer span {
+    display: block;
+    margin-top: 12px;
+    color: white;
+    font-weight: bold;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff739b;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0); opacity: 1; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+button {
+    background: #ff739b;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+button:hover {
+    background: #e94c7b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>❤️ إلى أخويا أحمد ❤️</h1>
+    <p>مش مجرد صاحب.. أنت أخويا اللي ليا وسندي في الدنيا</p>
+    <button onclick="document.getElementById('message').scrollIntoView({behavior:'smooth'})">
+        افتح رسالتك ❤️
+    </button>
+</header>
+
+<section id="message">
+    <h2>💌 رسالة من القلب</h2>
+    <div class="message">
+        يا أحمد، يمكن الكلام مش كفاية يوصف مكانتك عندي،
+        بس عايزك تعرف إنك مش مجرد صاحب عادي،
+        أنت أخويا اللي ليا، واللي أفتخر إني عرفته.
+
+        <br>
+
+        الأخ مش شرط يكون من نفس الدم،
+        الأخ هو اللي تلاقيه وقت الشدة،
+        واللي يفرح لفرحك ويقف جنبك وقت تعبك.
+
+        <br>
+
+        ربنا يديم صداقتنا وأخوتنا،
+        ويفضل بينا عشرة عمر وذكريات حلوة،
+        وتفضل دايماً أخويا وسندي ❤️
+    </div>
+</section>
+
+<section>
+    <h2>📸 ذكريات الأخوة</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600" alt="أصدقاء">
+        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600" alt="أصدقاء معاً">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600" alt="لحظات الصداقة">
+    </div>
+</section>
+
+<section>
+    <h2>✍️ قصيدة: أخويا وسندي</h2>
+    <div class="poem">
+        يا أحمد يا صاحبي يا أغلى الناس<br>
+        يا أخويا وقت الشدة والإحساس<br>
+        لو الدنيا يوم ضاقت عليّا<br>
+        ألاقيك جنبي تنور ليّا<br><br>
+
+        مش بالدم الأخوة بتكون<br>
+        دي بالمواقف والقلوب اللي تصون<br>
+        عشرة سنين ولا ألف حكاية<br>
+        تفضل أخويا للنهاية ❤️
+    </div>
+
+    <h2>🌹 قصيدة: الصحاب الجدعان</h2>
+    <div class="poem">
+        الصحاب مش بالكلام والحكايات<br>
+        الصحاب مواقف في أصعب الأوقات<br>
+        صاحب يصونك في غيابك<br>
+        ويفرح من قلبه لنجاحك<br><br>
+
+        يا أحمد يا صاحب العِشرة الجميلة<br>
+        وجودك في حياتي نعمة كبيرة<br>
+        مهما الأيام بينا تدور<br>
+        تفضل أخويا وأغلى من النور ❤️
+    </div>
+</section>
+
+<footer>
+    ❤️ إلى أحمد.. أخويا اللي ليا ❤️
+    <span>مع تحياتي الباش مهندس مهند 👑</span>
+    <p style="font-size:14px;margin-top:15px;color:#aaa">
+        Brothers By Choice ❤️
+    </p>
+</footer>
+
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = (15 + Math.random() * 25) + 'px';
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
+```
